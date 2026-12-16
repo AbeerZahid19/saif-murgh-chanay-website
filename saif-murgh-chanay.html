@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Saif Murgh Chanay — Firdous Market, Gulberg III, Lahore</title>
+<meta name="description" content="Saif Murgh Chanay, Firdous Market, Block J, Gulberg III, Lahore. Lahori murgh chanay nashta from 5:30 AM. Office and bulk nashta orders. Call 0322 8423926.">
+<meta name="theme-color" content="#1f4d36">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;600;700&family=Noto+Nastaliq+Urdu:wght@700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --sun:#ffc93c; --sun-2:#ffdf7e; --peach:#ffefd2; --cream:#fffaf0;
+    --green:#1f4d36; --green-2:#2e6b4c; --chana:#d99a3d; --chili:#e2472b;
+    --ink:#20251f; --muted:#6a6f63; --line:rgba(32,37,31,.12);
+    --r:26px; --max:1160px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:80px}
+  body{font-family:"Nunito",system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  a{color:inherit} button{font:inherit;cursor:pointer} svg{display:block}
+  .wrap{width:min(100% - 2.5rem, var(--max));margin-inline:auto}
+  .bl{font-family:"Baloo 2",system-ui,sans-serif;line-height:1.02;letter-spacing:-.01em}
+  .urdu{font-family:"Noto Nastaliq Urdu",serif;line-height:2.1}
+  .label{display:inline-block;background:var(--green);color:var(--sun);font-weight:700;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;padding:.35rem .8rem;border-radius:999px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:1rem 1.6rem;border-radius:18px;font-weight:700;text-decoration:none;border:0;transition:transform .15s, box-shadow .2s, background .2s}
+  .btn:hover{transform:translateY(-3px)}
+  .btn-green{background:var(--green);color:#fff;box-shadow:0 6px 0 #133423}
+  .btn-green:hover{box-shadow:0 9px 0 #133423}
+  .btn-sun{background:var(--sun);color:var(--green);box-shadow:0 6px 0 #d9a41f}
+  .btn-sun:hover{box-shadow:0 9px 0 #d9a41f}
+  .btn-ghost{background:#fff;color:var(--green);border:2px solid var(--green)}
+
+  header.site{position:sticky;top:0;z-index:50;background:rgba(255,250,240,.9);backdrop-filter:blur(12px);border-bottom:2px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:74px;gap:1rem}
+  .brand{display:flex;align-items:center;gap:.7rem;text-decoration:none}
+  .brand svg{width:46px;height:46px}
+  .brand b{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:1.35rem;color:var(--green);line-height:1}
+  .brand small{display:block;font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--chana)}
+  .links{display:flex;gap:.2rem;list-style:none}
+  .links a{display:block;padding:.55rem .95rem;border-radius:12px;text-decoration:none;font-weight:700;color:var(--green)}
+  .links a:hover{background:var(--peach)}
+  .burger{display:none;width:46px;height:46px;border-radius:14px;border:2px solid var(--green);background:#fff}
+  .burger span{display:block;width:18px;height:2.5px;border-radius:2px;background:var(--green);margin:4px auto;transition:transform .25s,opacity .2s}
+  .burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6.5px) rotate(45deg)}
+  .burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+  .burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
+
+  /* Hero: sunrise */
+  .hero{position:relative;overflow:hidden;background:linear-gradient(180deg, #fff3cf 0%, var(--cream) 100%)}
+  .sunburst{position:absolute;left:50%;top:62%;width:1400px;height:1400px;transform:translate(-50%,-50%);background:repeating-conic-gradient(from 0deg, rgba(255,201,60,.18) 0 8deg, transparent 8deg 16deg);border-radius:50%;animation:spin 90s linear infinite;pointer-events:none}
+  @keyframes spin{to{transform:translate(-50%,-50%) rotate(360deg)}}
+  .hero .wrap{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center;padding:4rem 0 5rem}
+  .hero h1{font-size:clamp(3rem, 7vw, 5.6rem);font-weight:800;color:var(--green);margin:1rem 0 .2rem}
+  .hero h1 span{color:var(--chili)}
+  .hero .urdu{font-size:1.6rem;color:var(--chana);direction:rtl;text-align:left}
+  .hero p.lead{font-size:1.15rem;color:var(--muted);max-width:42ch;margin:.5rem 0 2rem}
+  .ctas{display:flex;gap:.9rem;flex-wrap:wrap}
+  .clock-card{display:inline-flex;align-items:center;gap:1rem;margin-top:2.2rem;background:#fff;border:2px solid var(--line);border-radius:20px;padding:.9rem 1.2rem}
+  .clock-card .dot{width:12px;height:12px;border-radius:50%;background:#33b36b;box-shadow:0 0 0 5px rgba(51,179,107,.2)}
+  .clock-card.closed .dot{background:var(--chili);box-shadow:0 0 0 5px rgba(226,71,43,.18)}
+  .clock-card b{display:block;font-family:"Baloo 2",sans-serif;font-size:1.15rem;color:var(--green);line-height:1.2}
+  .clock-card span{font-size:.88rem;color:var(--muted)}
+  .bowl-wrap{position:relative;max-width:460px;width:100%;justify-self:center;aspect-ratio:1}
+  .bowl-wrap svg{width:100%;height:100%}
+  .steam path{fill:none;stroke:rgba(31,77,54,.25);stroke-width:7;stroke-linecap:round;animation:steam 3s ease-in-out infinite}
+  .steam path:nth-child(2){animation-delay:1s}.steam path:nth-child(3){animation-delay:2s}
+  @keyframes steam{0%{opacity:0;transform:translateY(18px)}35%{opacity:1}100%{opacity:0;transform:translateY(-36px)}}
+  .sticker{position:absolute;background:var(--chili);color:#fff;font-family:"Baloo 2",sans-serif;font-weight:800;text-align:center;line-height:1;border-radius:50%;width:110px;height:110px;display:grid;place-items:center;transform:rotate(-12deg);top:4%;right:2%;box-shadow:0 10px 0 rgba(0,0,0,.12)}
+  .sticker small{display:block;font-size:.7rem;letter-spacing:.1em}
+
+  /* Timeline */
+  .day{background:var(--green);color:#fff}
+  .day .wrap{padding:2.6rem 0}
+  .day-bar{position:relative;height:16px;border-radius:999px;background:rgba(255,255,255,.12);margin:1.2rem 0 .7rem;overflow:hidden}
+  .day-bar .open{position:absolute;top:0;bottom:0;background:linear-gradient(90deg, var(--sun), var(--sun-2));border-radius:999px}
+  .day-bar .now{position:absolute;top:-5px;bottom:-5px;width:4px;border-radius:4px;background:#fff;box-shadow:0 0 0 4px rgba(255,255,255,.25)}
+  .day-ticks{display:flex;justify-content:space-between;font-size:.78rem;opacity:.7}
+  .day h2{font-size:1.6rem;font-weight:700}
+  .day p{opacity:.8}
+
+  section{padding:5.5rem 0}
+  .head{max-width:640px;margin-bottom:2.8rem}
+  .head h2{font-size:clamp(2.3rem, 5vw, 3.6rem);font-weight:800;color:var(--green);margin:.8rem 0 .6rem}
+  .head h2 span{color:var(--chili)}
+  .head p{color:var(--muted);font-size:1.05rem}
+  .center{text-align:center;margin-inline:auto}
+
+  /* Menu */
+  .menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+  .plate{background:#fff;border:2px solid var(--line);border-radius:var(--r);padding:1.6rem;display:flex;flex-direction:column;gap:.6rem;transition:transform .2s, box-shadow .2s}
+  .plate:hover{transform:translateY(-5px);box-shadow:0 14px 0 var(--peach)}
+  .plate.star{background:var(--sun);border-color:var(--sun)}
+  .plate .pic{width:78px;height:78px;border-radius:50%;background:var(--peach);display:grid;place-items:center}
+  .plate.star .pic{background:#fff}
+  .plate .pic svg{width:58px;height:58px}
+  .plate h3{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:1.45rem;color:var(--green);line-height:1.1}
+  .plate p{color:var(--muted);flex:1}
+  .plate.star p{color:#5a4a1a}
+  .plate .rate{font-weight:700;color:var(--green);font-size:.92rem}
+  .tags{display:flex;gap:.4rem;flex-wrap:wrap}
+  .tags span{font-size:.75rem;font-weight:700;background:var(--peach);color:var(--green);padding:.25rem .6rem;border-radius:999px}
+  .plate.star .tags span{background:#fff}
+  .note{margin-top:1.8rem;color:var(--muted);font-size:.9rem}
+
+  /* Office nashta planner */
+  .office{background:var(--peach)}
+  .planner{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
+  .pcard{background:#fff;border-radius:30px;padding:2.2rem;border:2px solid var(--line)}
+  .pcard h3{font-family:"Baloo 2",sans-serif;font-size:1.6rem;font-weight:800;color:var(--green);margin-bottom:1.2rem}
+  .row{margin-bottom:1.4rem}
+  .row label{display:flex;justify-content:space-between;font-weight:700;margin-bottom:.6rem}
+  .row output{font-family:"Baloo 2",sans-serif;font-size:1.7rem;color:var(--chili);line-height:1}
+  input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:12px;border-radius:999px;background:linear-gradient(90deg,var(--green) var(--p,20%), var(--peach) var(--p,20%));outline:none}
+  input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:28px;height:28px;border-radius:50%;background:var(--sun);border:4px solid var(--green)}
+  input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:var(--sun);border:4px solid var(--green)}
+  .seg{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem}
+  .seg button{border:2px solid var(--line);background:#fff;border-radius:14px;padding:.75rem .4rem;font-weight:700;color:var(--muted)}
+  .seg button[aria-pressed="true"]{border-color:var(--green);background:var(--green);color:#fff}
+  .field{width:100%;font:inherit;border:2px solid var(--line);border-radius:14px;padding:.85rem 1rem;background:var(--cream)}
+  .field:focus{outline:none;border-color:var(--green)}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
+  .receipt{background:var(--green);color:#fff;border-radius:30px;padding:2.2rem;display:flex;flex-direction:column;gap:1rem}
+  .receipt h3{font-family:"Baloo 2",sans-serif;font-size:1.6rem;font-weight:800;color:var(--sun)}
+  .lines{list-style:none;display:grid;gap:.55rem}
+  .lines li{display:flex;justify-content:space-between;gap:1rem;padding:.8rem 1rem;border-radius:14px;background:rgba(255,255,255,.08)}
+  .lines b{color:var(--sun)}
+  .fine{font-size:.82rem;opacity:.8}
+
+  /* Why */
+  .why{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+  .why > div{border-radius:var(--r);padding:1.6rem;background:#fff;border:2px solid var(--line)}
+  .why .em{font-size:2rem}
+  .why h3{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:1.2rem;color:var(--green);margin:.5rem 0 .2rem}
+  .why p{color:var(--muted);font-size:.95rem}
+
+  /* Visit */
+  .visit{display:grid;grid-template-columns:1fr 1.1fr;gap:1.4rem}
+  .vcard{background:var(--sun);border-radius:32px;padding:2.4rem;display:flex;flex-direction:column;gap:1.2rem}
+  .vcard h2{font-size:2.6rem;font-weight:800;color:var(--green)}
+  .vline{display:flex;gap:.9rem;align-items:flex-start;background:rgba(255,255,255,.55);border-radius:18px;padding:1rem}
+  .vline .em{font-size:1.3rem}
+  .vline small{display:block;font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.7rem;color:#7a5c10}
+  .hours{width:100%;border-collapse:collapse}
+  .hours td{padding:.25rem 0}
+  .hours td:last-child{text-align:right;font-weight:700}
+  .hours tr.today td{color:var(--chili)}
+  .map{border-radius:32px;overflow:hidden;border:2px solid var(--line);min-height:440px;background:var(--peach)}
+  .map iframe{width:100%;height:100%;min-height:440px;border:0;display:block}
+
+  .contact{background:var(--green);color:#fff;border-radius:36px;padding:3.4rem;display:grid;grid-template-columns:1.2fr 1fr;gap:2rem;align-items:center}
+  .contact h2{font-size:clamp(2.2rem, 4.6vw, 3.4rem);font-weight:800;color:var(--sun)}
+  .contact p{opacity:.85;margin:.7rem 0 1.6rem;max-width:42ch}
+  .clist{display:grid;gap:.8rem}
+  .clist a{display:flex;align-items:center;gap:1rem;padding:1rem 1.2rem;border-radius:18px;background:rgba(255,255,255,.08);text-decoration:none;transition:background .2s}
+  .clist a:hover{background:rgba(255,255,255,.16)}
+  .clist .em{width:44px;height:44px;border-radius:12px;background:var(--sun);display:grid;place-items:center;font-size:1.2rem}
+  .clist small{display:block;opacity:.7}
+
+  footer{padding:3.5rem 0 7rem;color:var(--muted)}
+  .foot{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+  footer h4{font-family:"Baloo 2",sans-serif;color:var(--green);font-size:1.1rem;margin-bottom:.8rem}
+  footer ul{list-style:none;display:grid;gap:.45rem}
+  footer a{text-decoration:none} footer a:hover{color:var(--chili)}
+  .foot-b{margin-top:2.4rem;padding-top:1.4rem;border-top:2px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;font-size:.85rem}
+
+  .mbar{position:fixed;left:.75rem;right:.75rem;bottom:calc(.75rem + env(safe-area-inset-bottom));z-index:60;display:none;gap:.5rem;padding:.5rem;border-radius:22px;background:var(--green);box-shadow:0 14px 30px -10px rgba(0,0,0,.5)}
+  .mbar a{flex:1;text-align:center;padding:.85rem;border-radius:16px;font-weight:700;text-decoration:none;color:#fff}
+  .mbar .m1{background:var(--sun);color:var(--green)}
+
+  .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s, transform .7s}
+  .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+  @media (max-width:1000px){.why{grid-template-columns:1fr 1fr}.foot{grid-template-columns:1fr 1fr}.menu-grid{grid-template-columns:1fr 1fr}}
+  @media (max-width:860px){
+    .burger{display:block}
+    .links{position:absolute;top:100%;left:.75rem;right:.75rem;flex-direction:column;background:#fff;border:2px solid var(--line);border-radius:22px;padding:.5rem;opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .25s,transform .25s,visibility 0s linear .25s}
+    .links.open{opacity:1;visibility:visible;transform:none;transition:opacity .25s,transform .25s}
+    .links a{padding:.9rem 1rem}
+    .hero .wrap,.planner,.visit,.contact{grid-template-columns:1fr}
+    .bowl-wrap{max-width:330px;order:-1}
+    .hero .wrap{padding:2rem 0 4rem}
+    .mbar{display:flex}
+    section{padding:4.2rem 0}
+  }
+  @media (max-width:560px){
+    .menu-grid,.why,.foot,.two{grid-template-columns:1fr}
+    .pcard,.receipt,.vcard{padding:1.6rem}
+    .contact{padding:2rem;border-radius:28px}
+    .sticker{width:90px;height:90px;font-size:.85rem}
+  }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <nav class="wrap nav" aria-label="Main">
+    <a href="#top" class="brand" aria-label="Saif Murgh Chanay home">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="23" fill="#ffc93c"/><path d="M9 24h30a15 12 0 0 1-30 0z" fill="#1f4d36"/><g fill="#d99a3d"><circle cx="18" cy="26" r="2.6"/><circle cx="24" cy="28" r="2.6"/><circle cx="30" cy="26" r="2.6"/></g><path d="M18 18q-2-3 0-6M24 18q-2-3 0-6M30 18q-2-3 0-6" stroke="#1f4d36" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+      <span><b>Saif</b><small>Murgh Chanay</small></span>
+    </a>
+    <ul class="links" id="links">
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#office">Office nashta</a></li>
+      <li><a href="#why">Why us</a></li>
+      <li><a href="#visit">Visit</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="links"><span></span><span></span><span></span></button>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero" style="padding:0">
+    <div class="sunburst" aria-hidden="true"></div>
+    <div class="wrap">
+      <div>
+        <span class="label">Firdous Market · Gulberg III</span>
+        <h1 class="bl">Subah ki shuruaat,<br><span>murgh chanay</span> ke saath.</h1>
+        <p class="urdu" lang="ur">سیف مرغ چنے</p>
+        <p class="lead">Hot Lahori murgh chanay with fresh naan, served from 5:30 in the morning. A proper desi nashta before work, class or the school run.</p>
+        <div class="ctas">
+          <a href="tel:+923228423926" class="btn btn-green">📞 Call 0322 8423926</a>
+          <a href="#office" class="btn btn-sun">Order for the office →</a>
+        </div>
+        <div class="clock-card" id="clockCard"><span class="dot"></span><div><b id="clockTitle">Open from 5:30 AM</b><span id="clockSub">Mon–Sat till 3 PM · Sun till 1 PM</span></div></div>
+      </div>
+      <div class="bowl-wrap" aria-hidden="true">
+        <svg viewBox="0 0 400 400">
+          <defs>
+            <radialGradient id="gravy" cx="50%" cy="40%" r="65%"><stop offset="0" stop-color="#e9a84c"/><stop offset=".7" stop-color="#c7782b"/><stop offset="1" stop-color="#8f4c17"/></radialGradient>
+            <linearGradient id="bowl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2e6b4c"/><stop offset="1" stop-color="#173b29"/></linearGradient>
+            <linearGradient id="naan" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6dca0"/><stop offset="1" stop-color="#d9a55a"/></linearGradient>
+          </defs>
+          <g class="steam"><path d="M160 120 Q148 90 160 62 Q172 36 160 10"/><path d="M200 112 Q188 82 200 54 Q212 28 200 2"/><path d="M240 120 Q228 90 240 62 Q252 36 240 10"/></g>
+          <ellipse cx="200" cy="350" rx="150" ry="18" fill="rgba(31,77,54,.12)"/>
+          <!-- naan behind -->
+          <path d="M40 250 Q60 150 160 170 Q130 260 70 300 Q40 290 40 250Z" fill="url(#naan)" stroke="#b98236" stroke-width="2"/>
+          <g fill="#a8682a" opacity=".55"><circle cx="85" cy="230" r="5"/><circle cx="110" cy="210" r="4"/><circle cx="95" cy="265" r="4"/><circle cx="125" cy="240" r="3"/></g>
+          <!-- bowl -->
+          <path d="M70 190 Q70 330 200 340 Q330 330 330 190 Z" fill="url(#bowl)"/>
+          <ellipse cx="200" cy="190" rx="130" ry="34" fill="#173b29"/>
+          <ellipse cx="200" cy="192" rx="118" ry="27" fill="url(#gravy)"/>
+          <!-- chickpeas -->
+          <g fill="#f0c27a" stroke="#b8802f" stroke-width="1.5">
+            <circle cx="140" cy="190" r="8"/><circle cx="160" cy="200" r="8"/><circle cx="182" cy="186" r="8"/><circle cx="230" cy="198" r="8"/><circle cx="252" cy="186" r="8"/><circle cx="270" cy="198" r="8"/><circle cx="210" cy="205" r="7"/>
+          </g>
+          <!-- chicken -->
+          <path d="M190 178 q22 -14 40 0 q6 16 -18 20 q-24 0 -22 -20z" fill="#b5652a" stroke="#7e3f12" stroke-width="2"/>
+          <!-- garnish -->
+          <g stroke="#2f8a3e" stroke-width="4" stroke-linecap="round"><path d="M150 182 l10 -6"/><path d="M262 178 l8 -8"/><path d="M216 176 l8 -6"/></g>
+          <g stroke="#fff4dc" stroke-width="3" stroke-linecap="round"><path d="M170 196 l12 0"/><path d="M240 206 l10 -2"/></g>
+          <circle cx="280" cy="186" r="6" fill="#e2472b"/>
+          <path d="M100 250 Q200 290 300 250" stroke="#ffc93c" stroke-width="5" fill="none" opacity=".7"/>
+        </svg>
+        <div class="sticker"><div><small>NASHTA</small>5:30<br>AM</div></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="day" aria-label="Today's opening hours">
+    <div class="wrap">
+      <h2 class="bl">Breakfast hours</h2>
+      <p id="dayText">We serve nashta from early morning until lunch.</p>
+      <div class="day-bar"><span class="open" id="openBar"></span><span class="now" id="nowMark"></span></div>
+      <div class="day-ticks"><span>12 AM</span><span>6 AM</span><span>12 PM</span><span>6 PM</span><span>12 AM</span></div>
+    </div>
+  </div>
+
+  <!-- Menu -->
+  <section id="menu">
+    <div class="wrap">
+      <div class="head reveal">
+        <span class="label">Menu</span>
+        <h2 class="bl">Simple nashta, <span>done properly</span></h2>
+        <p>Rates change with the market. Ask at the counter or call for today's rate.</p>
+      </div>
+      <div class="menu-grid">
+        <article class="plate star reveal">
+          <div class="pic"><svg viewBox="0 0 60 60"><path d="M8 28h44a22 18 0 0 1-44 0z" fill="#1f4d36"/><ellipse cx="30" cy="28" rx="22" ry="5" fill="#c7782b"/><g fill="#f0c27a"><circle cx="22" cy="28" r="3"/><circle cx="30" cy="29" r="3"/><circle cx="38" cy="28" r="3"/></g><path d="M26 25q5-4 10 0" fill="#b5652a"/></svg></div>
+          <h3>Murgh Chanay</h3>
+          <p>Our signature: chicken cooked into spicy Lahori chanay. Best with hot naan.</p>
+          <div class="tags"><span>Signature</span><span>🌶️ Spicy</span></div>
+          <div class="rate">Rate at counter</div>
+        </article>
+        <article class="plate reveal">
+          <div class="pic"><svg viewBox="0 0 60 60"><path d="M8 28h44a22 18 0 0 1-44 0z" fill="#2e6b4c"/><ellipse cx="30" cy="28" rx="22" ry="5" fill="#d99a3d"/><g fill="#f0c27a"><circle cx="20" cy="28" r="3"/><circle cx="27" cy="29" r="3"/><circle cx="34" cy="28" r="3"/><circle cx="41" cy="29" r="3"/></g></svg></div>
+          <h3>Sada Chanay</h3>
+          <p>Classic chickpeas in a thick masala gravy, for a lighter plate.</p>
+          <div class="tags"><span>Classic</span></div>
+          <div class="rate">Rate at counter</div>
+        </article>
+        <article class="plate reveal">
+          <div class="pic"><svg viewBox="0 0 60 60"><ellipse cx="30" cy="32" rx="24" ry="16" fill="#e8c27e" stroke="#b98236" stroke-width="2"/><g fill="#a8682a" opacity=".6"><circle cx="22" cy="28" r="2.5"/><circle cx="34" cy="26" r="2"/><circle cx="30" cy="36" r="2.5"/><circle cx="40" cy="34" r="2"/></g></svg></div>
+          <h3>Naan</h3>
+          <p>Fresh from the tandoor to scoop up every bit of the chanay.</p>
+          <div class="tags"><span>From the tandoor</span></div>
+          <div class="rate">Rate at counter</div>
+        </article>
+      </div>
+      <p class="note">Ask at the counter what else is on the menu today. Takeaway available, and orders on foodpanda.</p>
+    </div>
+  </section>
+
+  <!-- Office nashta planner -->
+  <section class="office" id="office">
+    <div class="wrap">
+      <div class="head reveal">
+        <span class="label">Office &amp; bulk nashta</span>
+        <h2 class="bl">Breakfast for the <span>whole team</span></h2>
+        <p>Tell us how many people and when. We'll suggest the quantities and send it to us on WhatsApp so we can confirm the rate and time.</p>
+      </div>
+      <div class="planner reveal">
+        <div class="pcard">
+          <h3>Plan your order</h3>
+          <div class="row">
+            <label for="ppl">People <output id="pplOut">10</output></label>
+            <input type="range" id="ppl" min="2" max="80" value="10">
+          </div>
+          <div class="row">
+            <label>Mix</label>
+            <div class="seg" id="mix">
+              <button type="button" data-m="0" aria-pressed="false">All sada</button>
+              <button type="button" data-m="0.5" aria-pressed="true">Half &amp; half</button>
+              <button type="button" data-m="1" aria-pressed="false">All murgh</button>
+            </div>
+          </div>
+          <div class="row" style="margin-bottom:0">
+            <label>Your details</label>
+            <div style="display:grid;gap:.6rem">
+              <div class="two"><input class="field" id="nm" placeholder="Name" autocomplete="name"><input class="field" id="ph" type="tel" placeholder="Phone" autocomplete="tel"></div>
+              <input class="field" id="when" placeholder="Day & time, e.g. Monday 9 AM">
+              <input class="field" id="addr" placeholder="Office address, or 'Pickup'">
+            </div>
+          </div>
+        </div>
+        <div class="receipt">
+          <h3>Suggested order</h3>
+          <ul class="lines" id="lines"></ul>
+          <p class="fine">A rough guide: one plate and two naan per person. The shop confirms the rate, delivery and time on WhatsApp. Nothing is stored on this site.</p>
+          <a class="btn btn-sun" id="wa" href="#" target="_blank" rel="noopener">Send on WhatsApp →</a>
+          <a class="btn" href="tel:+923228423926" style="background:rgba(255,255,255,.1);color:#fff">Or call 0322 8423926</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why -->
+  <section id="why">
+    <div class="wrap">
+      <div class="head reveal">
+        <span class="label">Why Saif</span>
+        <h2 class="bl">Gulberg's <span>morning stop</span></h2>
+      </div>
+      <div class="why">
+        <div class="reveal"><div class="em">🌅</div><h3>Early start</h3><p>Open from 5:30 AM, so nashta is ready before the city wakes up.</p></div>
+        <div class="reveal"><div class="em">⭐</div><h3>Loved locally</h3><p>4.3★ from more than 240 Google reviews.</p></div>
+        <div class="reveal"><div class="em">🥡</div><h3>Takeaway ready</h3><p>Grab it on the way, or order on foodpanda.</p></div>
+        <div class="reveal"><div class="em">📍</div><h3>Easy to find</h3><p>Right in Firdous Market, Block J, Gulberg III.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Visit -->
+  <section id="visit" style="padding-top:0">
+    <div class="wrap visit">
+      <div class="vcard reveal">
+        <span class="label" style="width:fit-content">Visit</span>
+        <h2 class="bl">Firdous Market</h2>
+        <div class="vline"><span class="em">📍</span><div><small>Address</small>Firdous Market, Block J, Gulberg III, Lahore</div></div>
+        <div class="vline"><span class="em">🕠</span><div style="flex:1"><small>Hours</small>
+          <table class="hours" id="hours">
+            <tr data-d="1"><td>Mon – Sat</td><td>5:30 AM – 3:00 PM</td></tr>
+            <tr data-d="0"><td>Sunday</td><td>5:30 AM – 1:00 PM</td></tr>
+          </table></div></div>
+        <div class="vline"><span class="em">📞</span><div><small>Phone</small><a href="tel:+923228423926" style="text-decoration:none;font-weight:700">0322 8423926</a></div></div>
+        <a class="btn btn-green" style="width:fit-content" target="_blank" rel="noopener" href="https://www.google.com/maps/place/Saif+Murgh+Chanay/data=!4m7!3m6!1s0x3919044f4bd8ff6b:0x4a6d07e2782054df!8m2!3d31.5020749!4d74.3489357!16s%2Fg%2F12mkz7r65!19sChIJa__YS08EGTkR31QgeOIHbUo">Get directions →</a>
+      </div>
+      <div class="map reveal"><iframe title="Map showing Saif Murgh Chanay, Firdous Market, Gulberg III, Lahore" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=31.5020749,74.3489357&z=17&output=embed"></iframe></div>
+    </div>
+  </section>
+
+  <section id="contact" style="padding-top:0">
+    <div class="wrap">
+      <div class="contact reveal">
+        <div>
+          <h2 class="bl">Bhook lagi hai?<br>Call kar lein.</h2>
+          <p>Takeaway, office orders or a family nashta. Call or WhatsApp and we'll have it ready.</p>
+          <a href="tel:+923228423926" class="btn btn-sun">📞 Call now</a>
+        </div>
+        <div class="clist">
+          <a href="tel:+923228423926"><span class="em">📞</span><div><b>Call</b><small>0322 8423926</small></div></a>
+          <a href="https://wa.me/923228423926" target="_blank" rel="noopener"><span class="em">💬</span><div><b>WhatsApp</b><small>Send your order</small></div></a>
+          <a href="#visit"><span class="em">📍</span><div><b>Visit</b><small>Firdous Market, Gulberg III</small></div></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div><a href="#top" class="brand"><svg viewBox="0 0 48 48" aria-hidden="true" style="width:42px;height:42px"><circle cx="24" cy="24" r="23" fill="#ffc93c"/><path d="M9 24h30a15 12 0 0 1-30 0z" fill="#1f4d36"/></svg><span><b>Saif</b><small>Murgh Chanay</small></span></a><p style="margin-top:.8rem;max-width:30ch">Lahori murgh chanay nashta in Firdous Market, Gulberg III.</p></div>
+      <div><h4>Explore</h4><ul><li><a href="#menu">Menu</a></li><li><a href="#office">Office nashta</a></li><li><a href="#visit">Visit</a></li></ul></div>
+      <div><h4>Hours</h4><ul><li>Mon–Sat · 5:30 AM – 3 PM</li><li>Sun · 5:30 AM – 1 PM</li></ul></div>
+      <div><h4>Contact</h4><ul><li><a href="tel:+923228423926">0322 8423926</a></li><li><a href="https://wa.me/923228423926" target="_blank" rel="noopener">WhatsApp</a></li></ul></div>
+    </div>
+    <div class="foot-b"><span>© <span id="year"></span> Saif Murgh Chanay. All rights reserved.</span><span>Made in Lahore, before sunrise ☀️</span></div>
+  </div>
+</footer>
+
+<div class="mbar"><a class="m1" href="tel:+923228423926">📞 Call</a><a href="#office">Office order</a><a href="#visit">Directions</a></div>
+
+<script>
+  const burger=document.getElementById('burger'),links=document.getElementById('links');
+  burger.addEventListener('click',()=>{const o=links.classList.toggle('open');burger.setAttribute('aria-expanded',o);burger.setAttribute('aria-label',o?'Close menu':'Open menu');});
+  links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');burger.setAttribute('aria-expanded','false');}));
+
+  // Open status + day bar (Lahore time). Mon–Sat 5:30–15:00, Sun 5:30–13:00
+  const now=new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Karachi'}));
+  const d=now.getDay(), m=now.getHours()*60+now.getMinutes();
+  const close=d===0?780:900, open=330;
+  const isOpen=m>=open&&m<close;
+  const card=document.getElementById('clockCard');
+  card.classList.toggle('closed',!isOpen);
+  const fmt=x=>{const h=Math.floor(x/60),mm=x%60,ap=h>=12?'PM':'AM',hh=((h+11)%12)+1;return `${hh}${mm?':'+String(mm).padStart(2,'0'):''} ${ap}`;};
+  if(isOpen){document.getElementById('clockTitle').textContent='Open now · nashta is on';document.getElementById('clockSub').textContent=`Serving until ${fmt(close)} today`;}
+  else{document.getElementById('clockTitle').textContent='Closed now';document.getElementById('clockSub').textContent='Opens at 5:30 AM';}
+  document.getElementById('openBar').style.left=(open/1440*100)+'%';
+  document.getElementById('openBar').style.width=((close-open)/1440*100)+'%';
+  document.getElementById('nowMark').style.left=(m/1440*100)+'%';
+  document.getElementById('dayText').textContent=`Today (${now.toLocaleDateString('en-US',{weekday:'long'})}): 5:30 AM – ${fmt(close)}. ${isOpen?'We are open right now.':'We are closed right now.'}`;
+  document.querySelector(`#hours tr[data-d="${d===0?0:1}"]`).classList.add('today');
+  document.getElementById('year').textContent=new Date().getFullYear();
+
+  // Planner
+  const ppl=document.getElementById('ppl'); let mix=.5;
+  function plan(){
+    const n=+ppl.value; document.getElementById('pplOut').textContent=n;
+    ppl.style.setProperty('--p',((n-2)/78*100)+'%');
+    const murgh=Math.round(n*mix), sada=n-murgh;
+    const L=[]; if(murgh) L.push(['Murgh chanay',murgh+' plates']); if(sada) L.push(['Sada chanay',sada+' plates']);
+    L.push(['Naan',(n*2)+' pcs']);
+    document.getElementById('lines').innerHTML=L.map(([a,b])=>`<li><span>${a}</span><b>${b}</b></li>`).join('');
+    const v=id=>document.getElementById(id).value.trim()||'-';
+    const msg=['Assalam o Alaikum! Nashta order from the website:',`People: ${n}`,...L.map(([a,b])=>`• ${a}: ${b}`),`When: ${v('when')}`,`Name: ${v('nm')}`,`Phone: ${v('ph')}`,`Address / pickup: ${v('addr')}`,'','Please confirm the rate and time.'].join('\n');
+    document.getElementById('wa').href=`https://wa.me/923228423926?text=${encodeURIComponent(msg)}`;
+  }
+  ppl.addEventListener('input',plan);
+  ['nm','ph','when','addr'].forEach(i=>document.getElementById(i).addEventListener('input',plan));
+  document.querySelectorAll('#mix button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('#mix button').forEach(x=>x.setAttribute('aria-pressed',x===b));mix=+b.dataset.m;plan();}));
+  plan();
+
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.1});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
